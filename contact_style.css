@@ -1,0 +1,93 @@
+*{
+  margin:0;
+  padding:0;
+}
+
+body{
+   font-family: "Young Serif", serif;
+}
+
+
+
+.container{ padding:50px;}
+
+.sec-one{
+    
+    background-color: black;
+    color:white;
+    height:150px;
+    padding:20px;
+    
+}
+
+.sec-one__button{
+    margin-top:10px;
+    padding-top:5px;
+    padding-bottom:5px;
+    padding-right:10px;
+    padding-left:10px;
+    background-color:transparent;
+    border:2px solid orangered;
+    color:orangered;
+    display:inline-block;
+    text-decoration:none;
+    
+}
+.sec-one__button--red:hover{
+    background-color: orangered;
+    color:black;
+    
+}
+
+table{
+    padding:20px;
+}
+
+.sec-two,.sec-three{
+    margin-top:30px;
+}
+
+
+.sec-two__name,.sec-two__age,.sec-two__msg,.sec-two__button{
+    margin-top:20px;
+
+}
+
+.sec-two__place1,.sec-two__place2{
+    border:none;
+    border-bottom:1px solid black;
+}
+
+.sec-two__place3{
+    border:none;
+    border:1px solid black;
+}
+
+.sec-two__button{
+    background-color:transparent;
+    color:orangered;
+    border:2px solid orangered;
+    text-decoration:none;
+    padding-top:5px;
+    padding-bottom:5px;
+    padding-left:10px;
+    padding-right:10px;
+    display:inline-block;
+}
+
+.sec-two__button--red:hover{
+    background-color:red;
+    color:black;
+}
+
+.sec-three{
+    background-color:black;
+    color:white;
+    padding:20px;
+    height:100px;
+}
+
+.sec-three__link{
+    display:inline-block;
+}
+
